@@ -15,7 +15,7 @@
 Status
 - POW - พลังโจมตี
 - DEF - พลังป้องกัน
-- HP - พลังชีวิต
+- HP - พลังชีวิตเริ่มต้นเเละสูงสุดของ
 - Critical Limit - จำนวนการ์ด Critical Attack สูงสุดที่สามารถใส่ได้ใน Attack Deck 
 - Critical Power - ค่าพลังโจมตีที่เพิ่มขึ้นเมื่อโจมตีคริติคอล
 - Precision - จำนวนการ์ด Attack ที่เเสดงจาก Attack Deck ในการต่อสู้
