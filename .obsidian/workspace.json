@@ -11,10 +11,14 @@
             "id": "de41a0e64a8a7267",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "PRODUCTION/playtest week 1.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "playtest week 1"
             }
           }
         ]
@@ -95,6 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "PRODUCTION/playtest week 1.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -113,6 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "PRODUCTION/playtest week 1.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -155,6 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "PRODUCTION/playtest week 1.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -181,6 +188,26 @@
       "bases:Create new base": false
     }
   },
-  "active": "de41a0e64a8a7267",
-  "lastOpenFiles": []
+  "active": "7ff8aaead3545156",
+  "lastOpenFiles": [
+    "CARD/CD01_The Unrivaled.md",
+    "PRODUCTION/playtest week 1.md",
+    "SYSTEM/reason.md",
+    "SYSTEM/philosophy.md",
+    "SYSTEM/FAQ.md",
+    "SYSTEM/idea.md",
+    "SYSTEM/keyword.md",
+    "SYSTEM/rulebook.md",
+    "SYSTEM/component.md",
+    "ART/lore.md",
+    "ART/art direction.md",
+    "Untitled.md",
+    "ART",
+    "SYSTEM",
+    "PRODUCTION",
+    "CARD/EP01_When Destiny Calls.md",
+    "CARD/CD03_The Renegade.md",
+    "CARD/CD03_The Anima.md",
+    "CARD"
+  ]
 }
