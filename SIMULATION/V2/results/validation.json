@@ -1,0 +1,12 @@
+{
+  "games": 22200,
+  "groups": 22,
+  "source_hashes_and_snapshots_match": true,
+  "csv_counts_and_winners_match_summary": true,
+  "seat_and_seed_pairing_valid": true,
+  "resource_caps_valid_all_games": true,
+  "selected_replays_reproduced": 8,
+  "report_sections": 14,
+  "report_tables": 19,
+  "turn_limit_games": 0
+}

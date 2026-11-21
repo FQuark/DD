@@ -1,0 +1,332 @@
+[
+  {
+    "suite": "baseline",
+    "seed_pairs": 2000,
+    "seed_base": 202611120,
+    "zane_policy": "adaptive",
+    "charo_policy": "balanced",
+    "config": {
+      "reflect_mode": "normal",
+      "forced_skip_grit": true,
+      "timewarp_ready": false,
+      "swift_after_quota": true,
+      "max_turns": 200,
+      "mulligan": true
+    }
+  },
+  {
+    "suite": "policy_rush_aggressive",
+    "seed_pairs": 300,
+    "seed_base": 202611120,
+    "zane_policy": "rush",
+    "charo_policy": "aggressive",
+    "config": {
+      "reflect_mode": "normal",
+      "forced_skip_grit": true,
+      "timewarp_ready": false,
+      "swift_after_quota": true,
+      "max_turns": 200,
+      "mulligan": true
+    }
+  },
+  {
+    "suite": "policy_rush_balanced",
+    "seed_pairs": 300,
+    "seed_base": 202611120,
+    "zane_policy": "rush",
+    "charo_policy": "balanced",
+    "config": {
+      "reflect_mode": "normal",
+      "forced_skip_grit": true,
+      "timewarp_ready": false,
+      "swift_after_quota": true,
+      "max_turns": 200,
+      "mulligan": true
+    }
+  },
+  {
+    "suite": "policy_rush_defensive",
+    "seed_pairs": 300,
+    "seed_base": 202611120,
+    "zane_policy": "rush",
+    "charo_policy": "defensive",
+    "config": {
+      "reflect_mode": "normal",
+      "forced_skip_grit": true,
+      "timewarp_ready": false,
+      "swift_after_quota": true,
+      "max_turns": 200,
+      "mulligan": true
+    }
+  },
+  {
+    "suite": "policy_charge_aggressive",
+    "seed_pairs": 300,
+    "seed_base": 202611120,
+    "zane_policy": "charge",
+    "charo_policy": "aggressive",
+    "config": {
+      "reflect_mode": "normal",
+      "forced_skip_grit": true,
+      "timewarp_ready": false,
+      "swift_after_quota": true,
+      "max_turns": 200,
+      "mulligan": true
+    }
+  },
+  {
+    "suite": "policy_charge_balanced",
+    "seed_pairs": 300,
+    "seed_base": 202611120,
+    "zane_policy": "charge",
+    "charo_policy": "balanced",
+    "config": {
+      "reflect_mode": "normal",
+      "forced_skip_grit": true,
+      "timewarp_ready": false,
+      "swift_after_quota": true,
+      "max_turns": 200,
+      "mulligan": true
+    }
+  },
+  {
+    "suite": "policy_charge_defensive",
+    "seed_pairs": 300,
+    "seed_base": 202611120,
+    "zane_policy": "charge",
+    "charo_policy": "defensive",
+    "config": {
+      "reflect_mode": "normal",
+      "forced_skip_grit": true,
+      "timewarp_ready": false,
+      "swift_after_quota": true,
+      "max_turns": 200,
+      "mulligan": true
+    }
+  },
+  {
+    "suite": "policy_adaptive_aggressive",
+    "seed_pairs": 300,
+    "seed_base": 202611120,
+    "zane_policy": "adaptive",
+    "charo_policy": "aggressive",
+    "config": {
+      "reflect_mode": "normal",
+      "forced_skip_grit": true,
+      "timewarp_ready": false,
+      "swift_after_quota": true,
+      "max_turns": 200,
+      "mulligan": true
+    }
+  },
+  {
+    "suite": "policy_adaptive_balanced",
+    "seed_pairs": 300,
+    "seed_base": 202611120,
+    "zane_policy": "adaptive",
+    "charo_policy": "balanced",
+    "config": {
+      "reflect_mode": "normal",
+      "forced_skip_grit": true,
+      "timewarp_ready": false,
+      "swift_after_quota": true,
+      "max_turns": 200,
+      "mulligan": true
+    }
+  },
+  {
+    "suite": "policy_adaptive_defensive",
+    "seed_pairs": 300,
+    "seed_base": 202611120,
+    "zane_policy": "adaptive",
+    "charo_policy": "defensive",
+    "config": {
+      "reflect_mode": "normal",
+      "forced_skip_grit": true,
+      "timewarp_ready": false,
+      "swift_after_quota": true,
+      "max_turns": 200,
+      "mulligan": true
+    }
+  },
+  {
+    "suite": "policy_alternate_aggressive",
+    "seed_pairs": 300,
+    "seed_base": 202611120,
+    "zane_policy": "alternate",
+    "charo_policy": "aggressive",
+    "config": {
+      "reflect_mode": "normal",
+      "forced_skip_grit": true,
+      "timewarp_ready": false,
+      "swift_after_quota": true,
+      "max_turns": 200,
+      "mulligan": true
+    }
+  },
+  {
+    "suite": "policy_alternate_balanced",
+    "seed_pairs": 300,
+    "seed_base": 202611120,
+    "zane_policy": "alternate",
+    "charo_policy": "balanced",
+    "config": {
+      "reflect_mode": "normal",
+      "forced_skip_grit": true,
+      "timewarp_ready": false,
+      "swift_after_quota": true,
+      "max_turns": 200,
+      "mulligan": true
+    }
+  },
+  {
+    "suite": "policy_alternate_defensive",
+    "seed_pairs": 300,
+    "seed_base": 202611120,
+    "zane_policy": "alternate",
+    "charo_policy": "defensive",
+    "config": {
+      "reflect_mode": "normal",
+      "forced_skip_grit": true,
+      "timewarp_ready": false,
+      "swift_after_quota": true,
+      "max_turns": 200,
+      "mulligan": true
+    }
+  },
+  {
+    "suite": "reflect_mystic",
+    "seed_pairs": 1000,
+    "seed_base": 202611120,
+    "zane_policy": "adaptive",
+    "charo_policy": "balanced",
+    "config": {
+      "reflect_mode": "mystic",
+      "forced_skip_grit": true,
+      "timewarp_ready": false,
+      "swift_after_quota": true,
+      "max_turns": 200,
+      "mulligan": true
+    }
+  },
+  {
+    "suite": "reflect_direct",
+    "seed_pairs": 1000,
+    "seed_base": 202611120,
+    "zane_policy": "adaptive",
+    "charo_policy": "balanced",
+    "config": {
+      "reflect_mode": "direct",
+      "forced_skip_grit": true,
+      "timewarp_ready": false,
+      "swift_after_quota": true,
+      "max_turns": 200,
+      "mulligan": true
+    }
+  },
+  {
+    "suite": "forced_skip_no_grit",
+    "seed_pairs": 500,
+    "seed_base": 202611120,
+    "zane_policy": "adaptive",
+    "charo_policy": "balanced",
+    "config": {
+      "reflect_mode": "normal",
+      "forced_skip_grit": false,
+      "timewarp_ready": false,
+      "swift_after_quota": true,
+      "max_turns": 200,
+      "mulligan": true
+    }
+  },
+  {
+    "suite": "timewarp_ready_immediately",
+    "seed_pairs": 500,
+    "seed_base": 202611120,
+    "zane_policy": "adaptive",
+    "charo_policy": "balanced",
+    "config": {
+      "reflect_mode": "normal",
+      "forced_skip_grit": true,
+      "timewarp_ready": true,
+      "swift_after_quota": true,
+      "max_turns": 200,
+      "mulligan": true
+    }
+  },
+  {
+    "suite": "swift_requires_unused_quota",
+    "seed_pairs": 500,
+    "seed_base": 202611120,
+    "zane_policy": "adaptive",
+    "charo_policy": "balanced",
+    "config": {
+      "reflect_mode": "normal",
+      "forced_skip_grit": true,
+      "timewarp_ready": false,
+      "swift_after_quota": false,
+      "max_turns": 200,
+      "mulligan": true
+    }
+  },
+  {
+    "suite": "holdout_rush",
+    "seed_pairs": 500,
+    "seed_base": 203611120,
+    "zane_policy": "rush",
+    "charo_policy": "balanced",
+    "config": {
+      "reflect_mode": "normal",
+      "forced_skip_grit": true,
+      "timewarp_ready": false,
+      "swift_after_quota": true,
+      "max_turns": 200,
+      "mulligan": true
+    }
+  },
+  {
+    "suite": "holdout_charge",
+    "seed_pairs": 500,
+    "seed_base": 203611120,
+    "zane_policy": "charge",
+    "charo_policy": "balanced",
+    "config": {
+      "reflect_mode": "normal",
+      "forced_skip_grit": true,
+      "timewarp_ready": false,
+      "swift_after_quota": true,
+      "max_turns": 200,
+      "mulligan": true
+    }
+  },
+  {
+    "suite": "holdout_adaptive",
+    "seed_pairs": 500,
+    "seed_base": 203611120,
+    "zane_policy": "adaptive",
+    "charo_policy": "balanced",
+    "config": {
+      "reflect_mode": "normal",
+      "forced_skip_grit": true,
+      "timewarp_ready": false,
+      "swift_after_quota": true,
+      "max_turns": 200,
+      "mulligan": true
+    }
+  },
+  {
+    "suite": "holdout_alternate",
+    "seed_pairs": 500,
+    "seed_base": 203611120,
+    "zane_policy": "alternate",
+    "charo_policy": "balanced",
+    "config": {
+      "reflect_mode": "normal",
+      "forced_skip_grit": true,
+      "timewarp_ready": false,
+      "swift_after_quota": true,
+      "max_turns": 200,
+      "mulligan": true
+    }
+  }
+]

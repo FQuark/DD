@@ -1,0 +1,20 @@
+{
+  "python": "3.13.5",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "seed_base": 202611120,
+  "git_head": "d8a08f6fb889db3ff136dc688f4ba5210a72e32f",
+  "source_sha256": {
+    "SYSTEM/rulebook.md": "b776db9597d511eee19ce08f9785787ca3d9c70321c359fca29a46ed0baace2b",
+    "SYSTEM/FAQ.md": "132c69d9c951caaa73b98580c50b0dbf1a5e57a6b3edb8f7e54a196817d8575f",
+    "SYSTEM/Keyword.md": "030dbfc02963ac9a58479e2935d01c7093d624e332c03a3ff856f61b6d7803a3",
+    "CARD/CD01_The Unrivaled.md": "92eded793d9b48a5a2f41b9a7320f43b5a9c91b293f1d68cdee7957ccfc8b009",
+    "CARD/CD02_The Unbound.md": "91d218fd6f102f86d7387e0503c24eaac4bd19c644314e480bb99d2d5fec627d",
+    "CARD/CD03_The Anima.md": "1800916080432cf377c66296725b23c0de14c77e2b18e55b1a56351033c9c22e",
+    "SIMULATION/engine.py": "0d7ffb703fa9201de839b706b91f726e8a8637680c8fb9797d1b1094fa2f3c4c",
+    "SIMULATION/run_experiment.py": "013ff915c931842859975f6c6a9c68f76c9740bfb4bfb183ba5815d77d7e9f25"
+  },
+  "total_games_planned": 34200,
+  "warning": "SIMULATED HEURISTIC PLAY; NOT HUMAN PLAYTEST DATA OR EQUILIBRIUM ESTIMATES",
+  "runtime_seconds": 137.16552919999958,
+  "games_completed": 34200
+}

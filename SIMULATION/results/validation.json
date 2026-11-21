@@ -1,0 +1,11 @@
+{
+  "games": 34200,
+  "groups": 57,
+  "unit_tests_passed": 41,
+  "seed_sweep_games": 36,
+  "source_hashes_match": true,
+  "csv_group_counts_match": true,
+  "report_tables": 33,
+  "report_sections": 20,
+  "selected_replays_reproduced": 9
+}

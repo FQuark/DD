@@ -1,0 +1,21 @@
+{
+  "source_sha256": {
+    "CARD/CD01_The Unrivaled_2.md": "95524a8c98142f58245fc2af10f63f9202d1004a4707bfc2ab2251437c7ae9d9",
+    "CARD/CD02_The Unbound_2.md": "981fe3668ecab06f22d2c8bf6e4bfaabe436b4306a5a3cd0548328eaa288d5c0",
+    "SYSTEM/rulebook.md": "65ce668851a0b39b04ba427c0b9d6460eb9760b02dc327a845af3087e760a693",
+    "SYSTEM/Keyword.md": "030dbfc02963ac9a58479e2935d01c7093d624e332c03a3ff856f61b6d7803a3",
+    "SYSTEM/FAQ.md": "132c69d9c951caaa73b98580c50b0dbf1a5e57a6b3edb8f7e54a196817d8575f",
+    "SIMULATION/V2/engine.py": "86b5c18d86c8bc8fcb34749aaa67ec4136e7937c0150bf56ea86f51de2ea5e7d",
+    "SIMULATION/V2/run_experiment.py": "5a5f506180802424cac63738ac93f865ab6e5204bebd78674edcc261d07e7231",
+    "SIMULATION/V2/test_engine.py": "16670faa4c11a854c9e8f853640aad0cdf5f41c708c8c5871d732023582faed3"
+  },
+  "git_head": "d8a08f6fb889db3ff136dc688f4ba5210a72e32f",
+  "python": "3.13.5",
+  "seed_base": 202611120,
+  "planned_games": 22200,
+  "bootstrap_iterations": 800,
+  "warning": "HEURISTIC COMPUTER SIMULATION, NOT HUMAN PLAYTEST EVIDENCE",
+  "games_completed": 22200,
+  "runtime_seconds": 156.4358486000001,
+  "source_unchanged_during_run": true
+}

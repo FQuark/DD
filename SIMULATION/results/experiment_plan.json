@@ -1,0 +1,1427 @@
+[
+  {
+    "suite": "baseline",
+    "pair": [
+      "Zane",
+      "Charo"
+    ],
+    "pairs": 1000,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "baseline",
+    "pair": [
+      "Zane",
+      "Sui"
+    ],
+    "pairs": 1000,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "baseline",
+    "pair": [
+      "Charo",
+      "Sui"
+    ],
+    "pairs": 1000,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "attack_only",
+    "pair": [
+      "Zane",
+      "Charo"
+    ],
+    "pairs": 400,
+    "config": {
+      "mode": "attack",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "attack_only",
+    "pair": [
+      "Zane",
+      "Sui"
+    ],
+    "pairs": 400,
+    "config": {
+      "mode": "attack",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "attack_only",
+    "pair": [
+      "Charo",
+      "Sui"
+    ],
+    "pairs": 400,
+    "config": {
+      "mode": "attack",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "skills_only",
+    "pair": [
+      "Zane",
+      "Charo"
+    ],
+    "pairs": 400,
+    "config": {
+      "mode": "skills",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "skills_only",
+    "pair": [
+      "Zane",
+      "Sui"
+    ],
+    "pairs": 400,
+    "config": {
+      "mode": "skills",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "skills_only",
+    "pair": [
+      "Charo",
+      "Sui"
+    ],
+    "pairs": 400,
+    "config": {
+      "mode": "skills",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "mirror",
+    "pair": [
+      "Zane",
+      "Zane"
+    ],
+    "pairs": 300,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "mirror",
+    "pair": [
+      "Charo",
+      "Charo"
+    ],
+    "pairs": 300,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "mirror",
+    "pair": [
+      "Sui",
+      "Sui"
+    ],
+    "pairs": 300,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "policy_aggressive_aggressive",
+    "pair": [
+      "Zane",
+      "Charo"
+    ],
+    "pairs": 200,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "aggressive",
+      "aggressive"
+    ]
+  },
+  {
+    "suite": "policy_aggressive_aggressive",
+    "pair": [
+      "Zane",
+      "Sui"
+    ],
+    "pairs": 200,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "aggressive",
+      "aggressive"
+    ]
+  },
+  {
+    "suite": "policy_aggressive_aggressive",
+    "pair": [
+      "Charo",
+      "Sui"
+    ],
+    "pairs": 200,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "aggressive",
+      "aggressive"
+    ]
+  },
+  {
+    "suite": "policy_aggressive_balanced",
+    "pair": [
+      "Zane",
+      "Charo"
+    ],
+    "pairs": 200,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "aggressive",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "policy_aggressive_balanced",
+    "pair": [
+      "Zane",
+      "Sui"
+    ],
+    "pairs": 200,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "aggressive",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "policy_aggressive_balanced",
+    "pair": [
+      "Charo",
+      "Sui"
+    ],
+    "pairs": 200,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "aggressive",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "policy_aggressive_defensive",
+    "pair": [
+      "Zane",
+      "Charo"
+    ],
+    "pairs": 200,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "aggressive",
+      "defensive"
+    ]
+  },
+  {
+    "suite": "policy_aggressive_defensive",
+    "pair": [
+      "Zane",
+      "Sui"
+    ],
+    "pairs": 200,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "aggressive",
+      "defensive"
+    ]
+  },
+  {
+    "suite": "policy_aggressive_defensive",
+    "pair": [
+      "Charo",
+      "Sui"
+    ],
+    "pairs": 200,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "aggressive",
+      "defensive"
+    ]
+  },
+  {
+    "suite": "policy_balanced_aggressive",
+    "pair": [
+      "Zane",
+      "Charo"
+    ],
+    "pairs": 200,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "aggressive"
+    ]
+  },
+  {
+    "suite": "policy_balanced_aggressive",
+    "pair": [
+      "Zane",
+      "Sui"
+    ],
+    "pairs": 200,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "aggressive"
+    ]
+  },
+  {
+    "suite": "policy_balanced_aggressive",
+    "pair": [
+      "Charo",
+      "Sui"
+    ],
+    "pairs": 200,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "aggressive"
+    ]
+  },
+  {
+    "suite": "policy_balanced_balanced",
+    "pair": [
+      "Zane",
+      "Charo"
+    ],
+    "pairs": 200,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "policy_balanced_balanced",
+    "pair": [
+      "Zane",
+      "Sui"
+    ],
+    "pairs": 200,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "policy_balanced_balanced",
+    "pair": [
+      "Charo",
+      "Sui"
+    ],
+    "pairs": 200,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "policy_balanced_defensive",
+    "pair": [
+      "Zane",
+      "Charo"
+    ],
+    "pairs": 200,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "defensive"
+    ]
+  },
+  {
+    "suite": "policy_balanced_defensive",
+    "pair": [
+      "Zane",
+      "Sui"
+    ],
+    "pairs": 200,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "defensive"
+    ]
+  },
+  {
+    "suite": "policy_balanced_defensive",
+    "pair": [
+      "Charo",
+      "Sui"
+    ],
+    "pairs": 200,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "defensive"
+    ]
+  },
+  {
+    "suite": "policy_defensive_aggressive",
+    "pair": [
+      "Zane",
+      "Charo"
+    ],
+    "pairs": 200,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "defensive",
+      "aggressive"
+    ]
+  },
+  {
+    "suite": "policy_defensive_aggressive",
+    "pair": [
+      "Zane",
+      "Sui"
+    ],
+    "pairs": 200,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "defensive",
+      "aggressive"
+    ]
+  },
+  {
+    "suite": "policy_defensive_aggressive",
+    "pair": [
+      "Charo",
+      "Sui"
+    ],
+    "pairs": 200,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "defensive",
+      "aggressive"
+    ]
+  },
+  {
+    "suite": "policy_defensive_balanced",
+    "pair": [
+      "Zane",
+      "Charo"
+    ],
+    "pairs": 200,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "defensive",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "policy_defensive_balanced",
+    "pair": [
+      "Zane",
+      "Sui"
+    ],
+    "pairs": 200,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "defensive",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "policy_defensive_balanced",
+    "pair": [
+      "Charo",
+      "Sui"
+    ],
+    "pairs": 200,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "defensive",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "policy_defensive_defensive",
+    "pair": [
+      "Zane",
+      "Charo"
+    ],
+    "pairs": 200,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "defensive",
+      "defensive"
+    ]
+  },
+  {
+    "suite": "policy_defensive_defensive",
+    "pair": [
+      "Zane",
+      "Sui"
+    ],
+    "pairs": 200,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "defensive",
+      "defensive"
+    ]
+  },
+  {
+    "suite": "policy_defensive_defensive",
+    "pair": [
+      "Charo",
+      "Sui"
+    ],
+    "pairs": 200,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "defensive",
+      "defensive"
+    ]
+  },
+  {
+    "suite": "variant_no_mulligan",
+    "pair": [
+      "Zane",
+      "Charo"
+    ],
+    "pairs": 300,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": false,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "variant_no_mulligan",
+    "pair": [
+      "Zane",
+      "Sui"
+    ],
+    "pairs": 300,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": false,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "variant_no_mulligan",
+    "pair": [
+      "Charo",
+      "Sui"
+    ],
+    "pairs": 300,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": false,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "variant_punches_global_turn",
+    "pair": [
+      "Zane",
+      "Charo"
+    ],
+    "pairs": 300,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": false,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "variant_punches_global_turn",
+    "pair": [
+      "Zane",
+      "Sui"
+    ],
+    "pairs": 300,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": false,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "variant_punches_global_turn",
+    "pair": [
+      "Charo",
+      "Sui"
+    ],
+    "pairs": 300,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": false,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "variant_zane_ult_nonstack",
+    "pair": [
+      "Zane",
+      "Charo"
+    ],
+    "pairs": 300,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": false,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "variant_zane_ult_nonstack",
+    "pair": [
+      "Zane",
+      "Sui"
+    ],
+    "pairs": 300,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": false,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "variant_zane_ult_nonstack",
+    "pair": [
+      "Charo",
+      "Sui"
+    ],
+    "pairs": 300,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": false,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "variant_timewarp_immediate_ready",
+    "pair": [
+      "Zane",
+      "Charo"
+    ],
+    "pairs": 300,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": true,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "variant_timewarp_immediate_ready",
+    "pair": [
+      "Zane",
+      "Sui"
+    ],
+    "pairs": 300,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": true,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "variant_timewarp_immediate_ready",
+    "pair": [
+      "Charo",
+      "Sui"
+    ],
+    "pairs": 300,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": true,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "variant_counter_vs_main_mystic",
+    "pair": [
+      "Zane",
+      "Charo"
+    ],
+    "pairs": 300,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": true,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "variant_counter_vs_main_mystic",
+    "pair": [
+      "Zane",
+      "Sui"
+    ],
+    "pairs": 300,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": true,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "variant_counter_vs_main_mystic",
+    "pair": [
+      "Charo",
+      "Sui"
+    ],
+    "pairs": 300,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": true,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": true,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "variant_cooldown_zero_ready",
+    "pair": [
+      "Zane",
+      "Charo"
+    ],
+    "pairs": 300,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": false,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "variant_cooldown_zero_ready",
+    "pair": [
+      "Zane",
+      "Sui"
+    ],
+    "pairs": 300,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": false,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  },
+  {
+    "suite": "variant_cooldown_zero_ready",
+    "pair": [
+      "Charo",
+      "Sui"
+    ],
+    "pairs": 300,
+    "config": {
+      "mode": "full",
+      "cooldown_extra": false,
+      "zane_stacks": true,
+      "punches_own_turn": true,
+      "fatigue_priority": "draw",
+      "counter_after_check": false,
+      "counter_vs_mystic": false,
+      "timewarp_ready": false,
+      "mulligan": true,
+      "perks": true,
+      "max_turns": 240
+    },
+    "profiles": [
+      "balanced",
+      "balanced"
+    ]
+  }
+]

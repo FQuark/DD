@@ -62,7 +62,7 @@ Status
 #### Main Deck
 ประกอบไปด้วย Art 30 ใบ
 #### Attack Deck
-ประกอบไปด้วย Normal Attack, Critical Attack เเละ Special Attack รวมทั้งหมด 40 ใบ
+ประกอบไปด้วย Normal Attack, Critical Attack เเละ Special Attack รวมทั้งหมด 30 ใบ
 1. Critical Attack - มีจำนวนไม่เกิน Critical Limit ของ Duelist
 2. Special Attack - มีจำนวนไม่เกิน Special Limit ของ Duelist
 3. Normal Attack - เติมเต็มส่วนที่เหลือของ Attack Deck
