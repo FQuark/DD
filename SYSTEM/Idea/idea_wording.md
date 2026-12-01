@@ -1,3 +1,11 @@
+Art -> Ars
+ultimate -> ultima
+
+mastery 
+physica
+anima, arcanum
+machina 
+
 
 # draft 1 
 

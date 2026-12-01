@@ -1,4 +1,5 @@
-## Duelist Design Framework
+
+# Framework การออกเเบบตัวละคร
 
 1. Character Fantasy — ตัวตนของตัวละคร
 
@@ -47,3 +48,16 @@
 ลำดับการทำงานที่แนะนำ:
 
 Character Fantasy → Signature Mechanic → Gameplay Loop → Passive & Skills → Playtest & Balance
+
+## ยกตัวอย่างเช่น 
+Unrivaled Fist, Zane
+→
+Character Fantasy 
+นักสู้ที่อดทนป้องกันจนเมื่อพร้อมก็จะทุ่มทั้งหมดเพื่อปิดเกม
+→
+Signature Mechanic  
+เเต้มสะสมหลังจากไม่ได้โจมตี
+→
+Gameplay Loop 
+ป้องกันเพื่อสะสมเเต้ม -> เบิร์สดาเมจในเทิร์นที่พร้อม
+

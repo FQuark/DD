@@ -84,7 +84,7 @@ Ability:
 **Draw the String**
 **Type**: Instant
 **User**: ระยะไกล
-**Cost**: [Energy Tribute] (3)
+**Cost**: 0
 [ON] (คุณ Check ไม่พบการ์ดโจมตีคริติคอล): นำการ์ดที่ Check ทั้งหมดกลับเข้ากองการ์ดเเล้วสับ จากนั้นเริ่ม Check อีกครั้ง
 
 **Reposition**

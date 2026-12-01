@@ -54,3 +54,22 @@
 
 - Ready - พร้อม sym
 - Down - พัก sym
+
+- [COST] (X): *ability* - จ่าย X เป็นค่าคอสต์เพื่อสั่งใช้งาน ability
+
+- [ON] (X): 
+
+- [AURA] (X):
+
+- [USE] - ความสามารถประเภทสั่งใช้งานในช่วงเมนสเตจโดยใช้งานใน window idle
+
+- [INSTANT] - เเท็กที่บ่งบอกว่าความสามารถนี้สามารถตอบโต้ได้เเบบ Instant 
+ยกตัวอย่าง 
+**Quick-Shield**
+**Action Point:** 1
+**Skill Type**: Active
+**User:** 
+**Cooldown:** 1
+[INSTANT] ระหว่างการต่อสู้, ดูเอลลิสต์นี้ได้รับ DEF +2 จนจบการต่อสู้นั้น
+
+

@@ -2,13 +2,14 @@
 POW: 4
 DEF: 2
 HP: 40
+Action Limit: 3
 Critical Limit: 16
-Critical Power: 4
+Critical Power: 2
 Hit Count: 1
 Energy Gain: 0
 Special Limit: 4
 
-Attribute: Machina
+Attribute: Altera
 Mastery: Manipulator
 
 Ability: 
@@ -51,28 +52,48 @@ Passive
 
 **Ult**
 **User:** The puppet searching for its own meaning, Meraki
-**Cooldown:** 2
-**Cost:** 20
-สร้าง "Ningyou" บนเเอคโซนที่ว่างอยู่ของคุณ 1 ใบ, [Skill_Reset]
+AP: 1
+**Cooldown:** 1
+**Cost:** 15
+สร้าง "Ningyou" บนเเอคโซนที่ว่างอยู่ของคุณ 1 ใบ
 
 ---
 
 **Art 1**
-**Type**: Instant
+AP: 1
+**Type**: Normal
 **User**: อัญเชิญ
-**Cost**: [Critical Tribute] (1)
-
+**Cost**: [Energy_Tribute] (3)
+สร้าง "Ningyou" บนเเอคโซนที่ว่างอยู่ของคุณ 1 ใบ
 
 **Art 2**
-**Type**: Normal
+AP: 1
+**Type**: Normal 
 **User**: อัญเชิญ
 **Cost**: 0
-
+จนกระทั่งเริ่มต้นเทิร์นถัดไปของคุณ, ได้ [Shield] (2) ต่อ "Ningyou" ที่ควบคุม 1 ใบ
 
 **Art 3**
+AP: 1
 **Type**: Normal
 **User**: อัญเชิญ
 **Cost**: 0
+จนจบเทิร์น ดูเอลลิสต์ได้รับ HC +X
+(X คือจำนวน Ningyou ที่ควบคุมอยู่)
+
+**Art 4**
+AP: 0
+**Type**: Instant
+**User**: อัญเชิญ
+**Cost**: [Critical_Tribute] (1)
+[ON] (เริ่มต้นเ end stage ของคุณ): จั่วการ์ด 1 ใบ, เลือก art ในมือไม่เกิน 1 ใบเเล้วหมอบลง act zone 
+
+**Art 5**
+AP: 1
+**Type**: Normal
+**User**: อัญเชิญ
+**Cost**: 0
+Token ของคุณทั้งหมดได้รับ POW +1 จนจบเทิร์นนี้
 
 
 ---

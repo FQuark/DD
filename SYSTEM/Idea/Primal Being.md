@@ -7,8 +7,8 @@ Hit Count (HC) : 1
 Energy Gain (EG) : 0
 Special Limit (SL) : 0
 
-Attribute: Physica
-Mastery: Berserker
+Path: Arma
+Class: Berserker
 
 Ability: 
 หากดูเอลลิสต์นี้มี DEF <= 0, การ์ดนี้ได้รับ POW +2
