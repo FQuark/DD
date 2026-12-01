@@ -1,2 +1,37 @@
 .obsidian/workspace.json
+.obsidian/workspace-mobile.json
 SYSTEM/idea.md
+
+# Local synchronization metadata
+.stfolder/
+.stfolder.removed-*/
+.stversions/
+.stignore
+
+# Environment files and credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+.aws/
+.ssh/
+
+# Dependencies and generated files
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+dist/
+build/
+.next/
+
+# Local operating system files
+.DS_Store
+Thumbs.db
